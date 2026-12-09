@@ -138,8 +138,8 @@
     <encodingDesc>
       <p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture.</p>
       <refsDecl n="CTS">
-        <cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
-      </refsDecl>
+        <cRefPattern matchPattern="(.+)" n="work" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+       </refsDecl>
 <editorialDecl resp="#Galenus_verbatim">
 <correction>
 <p>Typographical errors of the printed edition are marked up by a &lt;choice&gt; element.</p>
@@ -205,8 +205,8 @@
   <text>
     <body>
       <div type="edition" xml:lang="grc" n="urn:cts:greekLit:tlg0057.tlg040.1st1K-grc1">
+        <div type="textpart" subtype="work" n="1" xml:id="_1">
         <pb n="6.832"/>
-        <div type="textpart" subtype="book" n="1" xml:id="_1">
           <head>ΓΑΛΗΝΟΥ ΠΕΡΙ ΤΗΣ ΕΞ ΕΝΥΠΝΙΩΝ
 <lb/>ΔΙΑΓΝΩΣΕΩΣ.
 </head>

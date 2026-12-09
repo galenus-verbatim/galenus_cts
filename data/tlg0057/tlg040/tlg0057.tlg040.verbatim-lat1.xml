@@ -113,8 +113,7 @@
     <encodingDesc>
       <p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE Architecture.</p>
       <refsDecl n="CTS">
-        <cRefPattern matchPattern="(.+).(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])"/>
-        <cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
+        <cRefPattern matchPattern="(.+)" n="work" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
       </refsDecl>
 <editorialDecl resp="#Galenus_verbatim">
 <correction>
@@ -172,8 +171,7 @@
   <text>
     <body><div type="edition" xml:lang="la" n="urn:cts:greekLit:tlg0057.tlg040.verbatim-lat1">
 <pb n="6.832"/>
-<div type="textpart" subtype="book" n="1">
-
+      <div type="textpart" subtype="work" n="1">
 <p rend="indent">
  <lb/>Insomnium vero corporis affectionem nobis indicati
 <lb/>Si quis in somnis incendium quidem rideat, a flava bile vexatur;
